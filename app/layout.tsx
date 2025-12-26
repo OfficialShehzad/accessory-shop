@@ -41,7 +41,7 @@ export default function RootLayout({
       >
         <div className='h-screen w-screen relative text-white font-mono'>
           {/* bubble bg */}
-          <BubbleBackground className='absolute' colors={colors} />
+          <BubbleBackground className='fixed' colors={colors} />
 
           {/* main content screen */}
           <div className='absolute h-screen w-screen'>

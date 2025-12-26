@@ -10,6 +10,8 @@ import { Button } from "@/components/ui/button";
 import { Heart } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useState } from "react";
+import { LiquidButton } from "./animate-ui/primitives/buttons/liquid";
+import { redirect } from "next/navigation";
 
 export function ProductCardTwo({ productData }: any) {
 	const [isFavorited, setIsFavorited] = useState(false);
@@ -19,6 +21,7 @@ export function ProductCardTwo({ productData }: any) {
 			className={cn(
 				"w-full max-w-[290px] border-0 rounded-3xl not-prose p-0",
 			)}
+			onClick={() => redirect(`/products/${productData.name}`)}
 		>
 			<CardContent className="p-0 overflow-hidden">
 				{/* Profile Image */}
@@ -44,7 +47,7 @@ export function ProductCardTwo({ productData }: any) {
 
 					{/* Follow Button */}
 					<div className="flex items-center justify-between gap-2">
-						<Button className="flex-1">Buy Now</Button>
+						<Button className="flex-1 cursor-pointer">Buy Now</Button>
 						<Button
 							size="icon"
 							variant="outline"

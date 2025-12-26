@@ -25,6 +25,7 @@
     "@systaliko-ui": "https://systaliko-ui.vercel.app/r/{name}.json",
     "@react-bits": "https://reactbits.dev/r/{name}.json",
     "@commercn": "https://commercn.com/r/{name}.json",
-    "@animate-ui": "https://animate-ui.com/r/{name}.json"
+    "@animate-ui": "https://animate-ui.com/r/{name}.json",
+    "@einui": "https://ui.eindev.ir/r/{name}.json"
   }
 }

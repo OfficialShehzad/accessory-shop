@@ -1,5 +1,6 @@
 'use client';
 
+import { redirect } from 'next/navigation';
 import { LiquidButton } from '../animate-ui/primitives/buttons/liquid';
 import BlurText from '../BlurText'
 import { ProductCardOne } from '../product-card-01';
@@ -44,16 +45,16 @@ const Hero = () => {
             isFollowing: false,
             price: 180.0,
         }
-    ]
+    ];
+
   return (
-    <div className='mx-auto w-[80vw] h-[80vh] mt-8 flex gap-14'>
-        <MainCard />
+    <div className='mx-auto w-[90vw] md:w-[80vw] h-[80vh] mt-8 flex flex-col md:flex-row-reverse gap-5 md:gap-14 bg-transparent'>
 
         <div className='flex flex-col'>
             {/* CTA */}
             <div className='mb-10'>
               <BlurText
-                  text="Buy yourself or your loved ones a cute gift!"
+                  text="Buy your loved ones a cute gift!"
                   delay={150}
                   animateBy="words"
                   direction="top"
@@ -85,9 +86,14 @@ const Hero = () => {
                           animationTo={undefined}
                           onAnimationComplete={undefined}
                       />
-                      <LiquidButton>See all</LiquidButton>
+                      <LiquidButton
+                          className='cursor-pointer px-4 py-1 bg-transparent rounded-sm border hover:text-black whitespace-nowrap'
+                          onClick={() => redirect('/products')}
+                      >
+                          See all
+                      </LiquidButton>
                   </div>
-                <div className='flex gap-6 mt-3 p-0'>
+                <div className='flex gap-6 mt-3 p-0 w-[90vw] md:w-[80vw] md:w-auto overflow-x-scroll md:overflow-hidden'>
                     {productData.map((product, index) => (
                         <div key={`${product.name}-${index}`}>
                             <ProductCardTwo productData={product} />
@@ -96,6 +102,9 @@ const Hero = () => {
                 </div>
             </div>
         </div>
+
+        <MainCard />
+
     </div>
   )
 }

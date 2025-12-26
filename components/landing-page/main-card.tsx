@@ -12,7 +12,7 @@ const MainCard = () => {
     ];
 
     return (
-        <CometCard className="w-min" rotateDepth={5} translateDepth={1}>
+        <CometCard className="w-min mx-auto md:mx-0 my-5" rotateDepth={5} translateDepth={1}>
             <button
                 type="button"
                 className="flex w-80 cursor-pointer flex-col items-stretch rounded-[16px] border-0 bg-transparent p-2"
